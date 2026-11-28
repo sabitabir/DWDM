@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Next-Day (t+1) PM2.5 Regression Performance (Mean ± SD across LOWO Winters, Embedded Feature Subset).}
+\label{tab:regression_perf}
+\begin{tabular}{llllll}
+\toprule
+Augmentation & Model & RMSE & MAE & R2 & Peak-Episode RMSE \\
+\midrule
+No\_Aug & CatBoost\_GPU & 37.41 ± 0.49 & 29.34 ± 0.33 & 0.382 ± 0.125 & 32.96 ± 5.63 \\
+No\_Aug & LightGBM & 38.99 ± 0.43 & 31.31 ± 1.01 & 0.328 ± 0.138 & 35.50 ± 5.02 \\
+No\_Aug & RandomForest & 35.36 ± 1.06 & 28.59 ± 1.05 & 0.450 ± 0.093 & 32.73 ± 5.15 \\
+No\_Aug & ResMLP\_1DCNN\_GRU\_CUDA & 44.05 ± 10.28 & 35.34 ± 9.23 & 0.072 ± 0.602 & 43.12 ± 14.53 \\
+No\_Aug & Ridge & 36.16 ± 4.04 & 28.29 ± 3.96 & 0.403 ± 0.262 & 34.11 ± 1.69 \\
+No\_Aug & XGBoost\_CUDA & 36.80 ± 0.03 & 29.42 ± 0.02 & 0.400 ± 0.136 & 33.62 ± 5.17 \\
+Tail\_Aug & CatBoost\_GPU & 37.41 ± 0.49 & 29.34 ± 0.33 & 0.382 ± 0.125 & 32.96 ± 5.63 \\
+Tail\_Aug & LightGBM & 38.99 ± 0.43 & 31.31 ± 1.01 & 0.328 ± 0.138 & 35.50 ± 5.02 \\
+Tail\_Aug & RandomForest & 35.36 ± 1.06 & 28.59 ± 1.05 & 0.450 ± 0.093 & 32.73 ± 5.15 \\
+Tail\_Aug & ResMLP\_1DCNN\_GRU\_CUDA & 44.05 ± 10.28 & 35.34 ± 9.23 & 0.072 ± 0.602 & 43.12 ± 14.53 \\
+Tail\_Aug & Ridge & 36.16 ± 4.04 & 28.29 ± 3.96 & 0.403 ± 0.262 & 34.11 ± 1.69 \\
+Tail\_Aug & XGBoost\_CUDA & 36.80 ± 0.03 & 29.42 ± 0.02 & 0.400 ± 0.136 & 33.62 ± 5.17 \\
+\bottomrule
+\end{tabular}
+\end{table}

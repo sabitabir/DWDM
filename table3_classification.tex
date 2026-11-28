@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Next-Day High-Pollution Episode Detection (>=150.5 ug/m3) With vs. Without Training-Fold Augmentation.}
+\label{tab:classification_perf}
+\begin{tabular}{llllllll}
+\toprule
+Augmentation & Model & Precision & Recall & F1 & F2 & PR-AUC & ROC-AUC \\
+\midrule
+No\_Aug & CatBoost\_GPU & 0.843 ± 0.017 & 1.000 ± 0.000 & 0.915 ± 0.010 & 0.964 ± 0.004 & 0.927 ± 0.014 & 0.842 ± 0.040 \\
+No\_Aug & LightGBM & 0.815 ± 0.017 & 0.995 ± 0.007 & 0.896 ± 0.008 & 0.953 ± 0.000 & 0.930 ± 0.028 & 0.825 ± 0.021 \\
+No\_Aug & LogisticRegression & 0.845 ± 0.051 & 0.960 ± 0.003 & 0.899 ± 0.028 & 0.935 ± 0.010 & 0.939 ± 0.037 & 0.828 ± 0.123 \\
+No\_Aug & RandomForest & 0.816 ± 0.035 & 1.000 ± 0.000 & 0.899 ± 0.021 & 0.957 ± 0.010 & 0.924 ± 0.020 & 0.824 ± 0.012 \\
+No\_Aug & TwoStage\_Hybrid\_Detector & 0.841 ± 0.013 & 0.981 ± 0.027 & 0.905 ± 0.004 & 0.949 ± 0.017 & 0.947 ± 0.012 & 0.853 ± 0.067 \\
+No\_Aug & XGBoost\_CUDA & 0.840 ± 0.018 & 0.988 ± 0.010 & 0.908 ± 0.006 & 0.954 ± 0.003 & 0.916 ± 0.005 & 0.804 ± 0.047 \\
+SMOTE\_ADASYN\_Aug & CatBoost\_GPU & 0.839 ± 0.003 & 0.998 ± 0.003 & 0.912 ± 0.003 & 0.961 ± 0.003 & 0.928 ± 0.017 & 0.839 ± 0.046 \\
+SMOTE\_ADASYN\_Aug & LightGBM & 0.833 ± 0.004 & 0.979 ± 0.023 & 0.900 ± 0.008 & 0.946 ± 0.017 & 0.932 ± 0.004 & 0.828 ± 0.052 \\
+SMOTE\_ADASYN\_Aug & LogisticRegression & 0.839 ± 0.042 & 0.970 ± 0.010 & 0.900 ± 0.029 & 0.940 ± 0.018 & 0.935 ± 0.029 & 0.817 ± 0.109 \\
+SMOTE\_ADASYN\_Aug & RandomForest & 0.825 ± 0.014 & 1.000 ± 0.000 & 0.904 ± 0.008 & 0.959 ± 0.004 & 0.944 ± 0.013 & 0.856 ± 0.052 \\
+SMOTE\_ADASYN\_Aug & TwoStage\_Hybrid\_Detector & 0.849 ± 0.025 & 0.991 ± 0.013 & 0.914 ± 0.009 & 0.958 ± 0.004 & 0.945 ± 0.015 & 0.842 ± 0.075 \\
+SMOTE\_ADASYN\_Aug & XGBoost\_CUDA & 0.842 ± 0.011 & 0.979 ± 0.023 & 0.905 ± 0.003 & 0.948 ± 0.015 & 0.915 ± 0.010 & 0.802 ± 0.064 \\
+\bottomrule
+\end{tabular}
+\end{table}

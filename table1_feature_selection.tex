@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Comparative Feature Selection Subsets, Cross-Winter Jaccard Stability, and Consensus Top-10 Predictors.}
+\label{tab:feature_selection}
+\begin{tabular}{lrll}
+\toprule
+Feature Selection Paradigm & Subset Size (k) & Jaccard Stability & Consensus Top-10 Predictors \\
+\midrule
+All Features & 139 & 1.000 & location\_id, latitude, longitude, pm25, pm1, aqi\_pm25, pm25\_min\_hourly, pm25\_max\_hourly, pm25\_sd\_hourly, pm25\_coverage\_pct \\
+Filter MI mRMR & 12 & 0.263 & pm25\_t0, pm25, humidity\_mean, dow\_sin, aqi\_pm25, weather\_hours, is\_brick\_kiln\_season\_lag1, pm25\_roll3\_std, wind\_v\_roll3\_mean, cloud\_cover\_mean\_lag1 \\
+Wrapper RFE & 12 & 0.263 & pm25, pm1, aqi\_pm25, pm25\_max\_hourly, pm25\_t0, wind\_u, pm25\_min\_hourly, day\_of\_year, dew\_point\_mean\_lag1, wind\_speed\_max\_lag1 \\
+Embedded LASSO LGBM & 12 & 0.143 & pm25, pm1, ventilation\_index, pressure\_mean, wind\_stagnation\_inv, wind\_speed\_max\_roll3\_mean, day\_of\_year, temp\_max, blh\_min\_lag1, day\_of\_year\_lag1 \\
+\bottomrule
+\end{tabular}
+\end{table}
