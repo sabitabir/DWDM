@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Comparative Feature Selection Subsets, Cross-Winter Jaccard Stability, and Consensus Top-10 Predictors.}
+\label{tab:feature_selection}
+\begin{tabularx}{\textwidth}{l c c >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Feature Selection Paradigm} & \textbf{Subset Size ($k$)} & \textbf{Jaccard Stability} & \textbf{Consensus Top-10 Predictors} \\
+\midrule
+All Features & 108 & 1.000 & \texttt{pm25}, \texttt{o3}, \texttt{pm25\_min\_hourly}, \texttt{pm25\_max\_hourly}, \texttt{pm25\_sd\_hourly}, \texttt{pm25\_coverage\_pct}, \texttt{pm25\_hours\_observed}, \texttt{temp\_mean}, \texttt{temp\_max}, \texttt{temp\_min} \\
+Filter (MI + mRMR) & 12 & 0.352 & \texttt{pm25}, \texttt{day\_of\_year\_lag1}, \texttt{pm25\_max\_hourly}, \texttt{wind\_dir\_dominant}, \texttt{temp\_min}, \texttt{pm25\_roll3\_max}, \texttt{is\_brick\_kiln\_season\_roll3\_mean}, \texttt{day\_of\_week}, \texttt{pm25\_min\_hourly}, \texttt{day\_of\_week\_lag1} \\
+Wrapper (RFE) & 12 & 0.473 & \texttt{pm25}, \texttt{dew\_point\_mean}, \texttt{wind\_v}, \texttt{dew\_point\_mean\_roll3\_mean}, \texttt{wind\_u}, \texttt{pm25\_roll7\_std}, \texttt{day\_of\_year\_roll3\_mean}, \texttt{wind\_u\_roll3\_mean}, \texttt{pm25\_lag3}, \texttt{wind\_dir\_dominant\_roll3\_mean} \\
+Embedded (LASSO + LGBM) & 12 & 0.600 & \texttt{pm25}, \texttt{winter\_day\_cos}, \texttt{pm25\_roll30\_mean}, \texttt{pressure\_mean}, \texttt{dew\_point\_mean}, \texttt{wind\_speed\_mean}, \texttt{days\_since\_rain}, \texttt{temp\_min}, \texttt{pm25\_min\_hourly}, \texttt{precip\_hours} \\
+\bottomrule
+\end{tabularx}
+\end{table*}

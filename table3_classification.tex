@@ -1,0 +1,37 @@
+\begin{table*}[t]
+\centering
+\caption{Next-Day High-Pollution Episode Detection Across US EPA Very Unhealthy ($\ge 150.5~\mu\text{g/m}^3$) and Hazardous ($\ge 250.5~\mu\text{g/m}^3$) Thresholds.}
+\label{tab:classification_perf}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllcccccc}
+\toprule
+\textbf{Threshold} & \textbf{Augmentation} & \textbf{Model} & \textbf{Precision} & \textbf{Recall} & \textbf{$F_1$} & \textbf{$F_2$} & \textbf{PR-AUC} & \textbf{ROC-AUC} \\
+\midrule
+$\ge 150.5$ & No\_Aug & CatBoost\_GPU & $0.790 \pm 0.088$ & $0.860 \pm 0.056$ & $0.822 \pm 0.068$ & $0.844 \pm 0.059$ & $0.892 \pm 0.066$ & $0.870 \pm 0.068$ \\
+$\ge 150.5$ & No\_Aug & LightGBM & $0.758 \pm 0.112$ & $0.897 \pm 0.071$ & $0.819 \pm 0.087$ & $0.863 \pm 0.073$ & $0.872 \pm 0.079$ & $0.855 \pm 0.070$ \\
+$\ge 150.5$ & No\_Aug & LogisticRegression & $0.732 \pm 0.104$ & $0.965 \pm 0.019$ & $0.829 \pm 0.072$ & $0.905 \pm 0.042$ & $0.898 \pm 0.056$ & $0.884 \pm 0.051$ \\
+$\ge 150.5$ & No\_Aug & RandomForest & $0.770 \pm 0.094$ & $0.916 \pm 0.037$ & $0.834 \pm 0.066$ & $0.881 \pm 0.047$ & $0.885 \pm 0.068$ & $0.873 \pm 0.062$ \\
+$\ge 150.5$ & No\_Aug & TwoStage\_Hybrid\_Detector & $0.796 \pm 0.092$ & $0.878 \pm 0.036$ & $0.833 \pm 0.060$ & $0.859 \pm 0.041$ & $0.894 \pm 0.060$ & $0.876 \pm 0.061$ \\
+$\ge 150.5$ & No\_Aug & XGBoost\_CUDA & $0.787 \pm 0.097$ & $0.866 \pm 0.061$ & $0.822 \pm 0.073$ & $0.847 \pm 0.062$ & $0.879 \pm 0.073$ & $0.864 \pm 0.067$ \\
+$\ge 150.5$ & SMOTE\_ADASYN\_Aug & CatBoost\_GPU & $0.789 \pm 0.081$ & $0.856 \pm 0.058$ & $0.819 \pm 0.060$ & $0.841 \pm 0.055$ & $0.887 \pm 0.068$ & $0.866 \pm 0.067$ \\
+$\ge 150.5$ & SMOTE\_ADASYN\_Aug & LightGBM & $0.790 \pm 0.094$ & $0.857 \pm 0.068$ & $0.820 \pm 0.073$ & $0.841 \pm 0.067$ & $0.872 \pm 0.073$ & $0.856 \pm 0.069$ \\
+$\ge 150.5$ & SMOTE\_ADASYN\_Aug & LogisticRegression & $0.728 \pm 0.111$ & $0.958 \pm 0.031$ & $0.823 \pm 0.076$ & $0.898 \pm 0.046$ & $0.893 \pm 0.064$ & $0.883 \pm 0.054$ \\
+$\ge 150.5$ & SMOTE\_ADASYN\_Aug & RandomForest & $0.772 \pm 0.097$ & $0.910 \pm 0.046$ & $0.833 \pm 0.070$ & $0.877 \pm 0.052$ & $0.886 \pm 0.071$ & $0.870 \pm 0.068$ \\
+$\ge 150.5$ & SMOTE\_ADASYN\_Aug & TwoStage\_Hybrid\_Detector & $0.798 \pm 0.094$ & $0.860 \pm 0.059$ & $0.827 \pm 0.075$ & $0.846 \pm 0.064$ & $0.893 \pm 0.060$ & $0.876 \pm 0.059$ \\
+$\ge 150.5$ & SMOTE\_ADASYN\_Aug & XGBoost\_CUDA & $0.785 \pm 0.095$ & $0.854 \pm 0.056$ & $0.816 \pm 0.073$ & $0.838 \pm 0.061$ & $0.881 \pm 0.073$ & $0.862 \pm 0.070$ \\
+$\ge 250.5$ & No\_Aug & CatBoost\_GPU & $0.334 \pm 0.179$ & $0.252 \pm 0.130$ & $0.265 \pm 0.123$ & $0.251 \pm 0.121$ & $0.322 \pm 0.162$ & $0.775 \pm 0.083$ \\
+$\ge 250.5$ & No\_Aug & LightGBM & $0.299 \pm 0.312$ & $0.188 \pm 0.181$ & $0.196 \pm 0.164$ & $0.186 \pm 0.167$ & $0.289 \pm 0.160$ & $0.751 \pm 0.081$ \\
+$\ge 250.5$ & No\_Aug & LogisticRegression & $0.237 \pm 0.130$ & $0.468 \pm 0.235$ & $0.304 \pm 0.158$ & $0.377 \pm 0.191$ & $0.308 \pm 0.154$ & $0.840 \pm 0.074$ \\
+$\ge 250.5$ & No\_Aug & RandomForest & $0.327 \pm 0.196$ & $0.309 \pm 0.153$ & $0.295 \pm 0.146$ & $0.298 \pm 0.144$ & $0.363 \pm 0.177$ & $0.814 \pm 0.074$ \\
+$\ge 250.5$ & No\_Aug & TwoStage\_Hybrid\_Detector & $0.565 \pm 0.367$ & $0.254 \pm 0.134$ & $0.313 \pm 0.144$ & $0.270 \pm 0.130$ & $0.342 \pm 0.167$ & $0.801 \pm 0.085$ \\
+$\ge 250.5$ & No\_Aug & XGBoost\_CUDA & $0.292 \pm 0.253$ & $0.191 \pm 0.171$ & $0.213 \pm 0.178$ & $0.196 \pm 0.170$ & $0.274 \pm 0.162$ & $0.774 \pm 0.077$ \\
+$\ge 250.5$ & SMOTE\_ADASYN\_Aug & CatBoost\_GPU & $0.188 \pm 0.150$ & $0.282 \pm 0.220$ & $0.211 \pm 0.160$ & $0.242 \pm 0.184$ & $0.317 \pm 0.190$ & $0.779 \pm 0.069$ \\
+$\ge 250.5$ & SMOTE\_ADASYN\_Aug & LightGBM & $0.195 \pm 0.134$ & $0.310 \pm 0.233$ & $0.224 \pm 0.146$ & $0.262 \pm 0.177$ & $0.302 \pm 0.190$ & $0.767 \pm 0.097$ \\
+$\ge 250.5$ & SMOTE\_ADASYN\_Aug & LogisticRegression & $0.187 \pm 0.088$ & $0.655 \pm 0.172$ & $0.275 \pm 0.105$ & $0.401 \pm 0.112$ & $0.279 \pm 0.142$ & $0.825 \pm 0.078$ \\
+$\ge 250.5$ & SMOTE\_ADASYN\_Aug & RandomForest & $0.183 \pm 0.140$ & $0.324 \pm 0.254$ & $0.204 \pm 0.139$ & $0.245 \pm 0.166$ & $0.292 \pm 0.168$ & $0.796 \pm 0.079$ \\
+$\ge 250.5$ & SMOTE\_ADASYN\_Aug & TwoStage\_Hybrid\_Detector & $0.206 \pm 0.153$ & $0.268 \pm 0.185$ & $0.220 \pm 0.159$ & $0.241 \pm 0.169$ & $0.363 \pm 0.207$ & $0.799 \pm 0.072$ \\
+$\ge 250.5$ & SMOTE\_ADASYN\_Aug & XGBoost\_CUDA & $0.310 \pm 0.297$ & $0.349 \pm 0.218$ & $0.288 \pm 0.209$ & $0.307 \pm 0.198$ & $0.330 \pm 0.221$ & $0.791 \pm 0.085$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

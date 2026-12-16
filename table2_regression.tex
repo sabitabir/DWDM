@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Next-Day ($t+1$) $\text{PM}_{2.5}$ Regression Performance (Mean $\pm$ SD across LOWO Winters, Filter MI+mRMR Subset).}
+\label{tab:regression_perf}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Regime} & \textbf{Model} & \textbf{RMSE} & \textbf{MAE} & \textbf{$R^2$} & \textbf{Peak-Episode RMSE} \\
+\midrule
+Baseline & Naive\_Persistence & $41.89 \pm 5.75$ & $31.24 \pm 4.20$ & $0.426 \pm 0.181$ & $46.13 \pm 7.58$ \\
+No\_Aug & CatBoost\_GPU & $38.05 \pm 4.85$ & $29.14 \pm 2.94$ & $0.523 \pm 0.151$ & $39.38 \pm 7.52$ \\
+No\_Aug & LightGBM & $39.75 \pm 4.63$ & $30.21 \pm 3.01$ & $0.477 \pm 0.176$ & $41.03 \pm 7.15$ \\
+No\_Aug & RandomForest & $37.65 \pm 4.70$ & $28.75 \pm 3.07$ & $0.535 \pm 0.142$ & $38.59 \pm 7.55$ \\
+No\_Aug & ResMLP\_1DCNN\_GRU & $42.20 \pm 8.04$ & $31.32 \pm 4.33$ & $0.399 \pm 0.276$ & $43.62 \pm 6.65$ \\
+No\_Aug & Ridge & $37.46 \pm 4.65$ & $28.73 \pm 2.81$ & $0.540 \pm 0.139$ & $39.17 \pm 7.70$ \\
+No\_Aug & XGBoost\_CUDA & $38.59 \pm 4.62$ & $29.49 \pm 3.04$ & $0.508 \pm 0.159$ & $39.69 \pm 7.11$ \\
+Tail\_Aug\_250 & CatBoost\_GPU & $38.91 \pm 4.45$ & $29.65 \pm 2.77$ & $0.503 \pm 0.150$ & $39.11 \pm 8.09$ \\
+Tail\_Aug\_250 & LightGBM & $39.89 \pm 4.77$ & $30.46 \pm 3.40$ & $0.475 \pm 0.171$ & $40.33 \pm 8.17$ \\
+Tail\_Aug\_250 & RandomForest & $42.28 \pm 3.46$ & $32.02 \pm 2.63$ & $0.418 \pm 0.139$ & $42.70 \pm 6.23$ \\
+Tail\_Aug\_250 & ResMLP\_1DCNN\_GRU & $52.05 \pm 12.46$ & $39.25 \pm 6.13$ & $0.061 \pm 0.561$ & $49.76 \pm 8.71$ \\
+Tail\_Aug\_250 & Ridge & $47.57 \pm 4.55$ & $37.89 \pm 3.80$ & $0.246 \pm 0.260$ & $45.48 \pm 6.30$ \\
+Tail\_Aug\_250 & XGBoost\_CUDA & $39.23 \pm 4.33$ & $29.85 \pm 2.89$ & $0.492 \pm 0.157$ & $39.75 \pm 7.46$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
